@@ -16,3 +16,10 @@ Purpose of dataset-movie project is a to have a large collection of movie docume
 
 # Database diagram
 ![database-diagram](https://res.cloudinary.com/dliiwzbjs/image/upload/v1560673743/dataset-movie/Screenshot_7.png)
+
+# Guide for project review
+* Create user through Web MVC or Web API user endpoint
+* For API review login user to get JWT token for further use
+* In postman before every request go to authorization tab and chose > Bearer Token, and put JWT in Token input
+* For swagger review, login user for JWT token. Put JWT when click on Authentication button with > Bearer and one white space before token
+* If swagger doesn't return valid response, disable > enable SSL in VS properties -> debug
